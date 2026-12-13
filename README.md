@@ -1,2 +1,3 @@
 # trs-poop
-trs v
+i bee gooning 
+like goning fr
